@@ -1,4 +1,5 @@
 #include <chrono>
+#include <iostream>
 
 #include <opencv2/highgui.hpp>
 
@@ -24,6 +25,6 @@ int main()
       break;
     }
   }
-
+  std::cout << "Exiting mindvision_demo" << std::endl;
   return 0;
 }
